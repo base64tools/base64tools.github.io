@@ -1,82 +1,18 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <title>JS Beautifier Online – Free Tool</title>
-  <meta name="description" content="Free online JavaScript beautifier. Format, indent, and pretty-print JS code easily. No signup required." />
-  <meta name="keywords" content="js beautifier, javascript formatter, js prettifier online" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/js-beautify/1.14.11/beautify.min.js"></script>
-  <style>
-    body { font-family: system-ui; background:#f8fafc; margin:0 }
-    header { background:#2563eb; color:white; padding:20px; text-align:center }
-    nav a { color:#e0e7ff; margin:0 10px; text-decoration:none }
-    main { max-width:900px; margin:40px auto; padding:0 20px }
-    textarea, button { width:100%; margin:8px 0; padding:10px }
-    button { background:#2563eb; color:white; border:none; cursor:pointer }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JavaScript beautifier | base64tools</title>
+<meta name="description" content="JavaScript beautifier. Free client-side utilities with no signup or saved inputs.">
+<meta name="theme-color" content="#216447">
+<link rel="stylesheet" href="styles.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/js-beautify/1.14.11/beautify.min.js"></script>
+<script defer src="core.js"></script>
+<script defer src="app.js"></script>
 </head>
-
 <body>
-
-<header>
-  <h1>JS Beautifier</h1>
-  <nav>
-    <a href="/">Home</a>
-    <a href="/base64.html">Base64</a>
-    <a href="/md5.html">MD5</a>
-    <a href="/js-beautifier.html">JS Beautifier</a>
-    <a href="/json-formatter.html">JSON</a>
-    <a href="/url-encoder.html">URL Encoder</a>
-  </nav>
-</header>
-
-<main>
-
-<p>
-JS Beautifier formats minified or ugly JavaScript code into a readable, indented structure. Useful for debugging, code reviews, and improving maintainability.
-</p>
-
-<textarea id="input" placeholder="Paste JavaScript code here"></textarea>
-
-<button onclick="beautifyJS()">Beautify</button>
-
-<textarea id="output" placeholder="Beautified Result" readonly></textarea>
-
-<h2>Example</h2>
-<pre>Input: function hello(){console.log("world");} → Output: function hello() {\n  console.log("world");\n}</pre>
-
-<h2>FAQ</h2>
-<p><strong>Does it support ES6+?</strong> Yes, it handles modern JavaScript syntax.</p>
-
-</main>
-
-<script>
-function beautifyJS() {
-  try {
-    document.getElementById('output').value = js_beautify(document.getElementById('input').value);
-  } catch {
-    document.getElementById('output').value = "Error beautifying JS";
-  }
-}
-</script>
-
-<!-- FAQ Schema -->
-<script type="application/ld+json">
-{
- "@context":"https://schema.org",
- "@type":"FAQPage",
- "mainEntity":[{
-   "@type":"Question",
-   "name":"What is JS beautification?",
-   "acceptedAnswer":{"@type":"Answer","text":"It reformats code for better readability without changing functionality."}
- },{
-   "@type":"Question",
-   "name":"Can it minify code?",
-   "acceptedAnswer":{"@type":"Answer","text":"This tool focuses on beautifying; use a minifier for compression."}
- }]
-}
-</script>
-
+<div id="app"></div>
+<noscript><h1>JavaScript beautifier</h1><p>Enable JavaScript to use these client-side tools.</p></noscript>
 </body>
 </html>
